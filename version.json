@@ -1,5 +1,5 @@
 {
   "version": "4.2",
-  "url": "https://github.com/Ducki3TV/voskhod-launcher/releases/download/4.2/voshod.exe",
-  "notes": "Обновление 4.2: добавлена автоматическая загрузка Java 21 для запуска игры без установленной Java в системе"
+  "url": "https://github.com/Ducki3TV/voskhod-launcher/releases/download/5.0/voshod.exe",
+  "notes": "Обновление лаунчера 5.0", "Глобальный релиз: живой онлайн сервера, голова скина, облачные новости, автоочистка модов и кнопка починки клиента."
 }
