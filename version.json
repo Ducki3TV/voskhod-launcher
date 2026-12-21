@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
-  "url": "https://github.com",
-  "notes": "Тестовое обновление 4.1: проверка облачного автообновления!"
+  "version": "4.2",
+  "url": "https://github.com/Ducki3TV/voskhod-launcher/releases/download/4.2/voshod.exe",
+  "notes": "Обновление 4.2: добавлена автоматическая загрузка Java 21 для запуска игры без установленной Java в системе"
 }
