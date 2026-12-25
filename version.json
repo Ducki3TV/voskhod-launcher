@@ -1,6 +1,6 @@
 {
   "version": "5.5",
-  "url": "https://github.com",
+  "url": "https://github.com/Ducki3TV/voskhod-launcher/releases/download/5.5/voshod.exe",
   "notes": "Исправлено сворачивание в панель задач, точный пинг сервера, автосворачивание при запуске игры и оптимизация чата.",
   "news": [
     {
